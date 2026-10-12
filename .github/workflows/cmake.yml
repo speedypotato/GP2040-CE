@@ -107,6 +107,7 @@ on:
           - SparkFunProMicroRP2350
           - SpeedyLabsBeamFox
           - SpeedyLabsLightFox
+          - SpeedyLabsSplitFox
           - WaveshareZero
           - WaveshareRP2350BPlusW
           - SGFDevices
