@@ -110,6 +110,7 @@ on:
           - SpeedyLabsSplitFox
           - SpeedyLabsSplitFoxMix
           - SpeedyLabsSplitFoxHE
+          - SpeedyLabsSplitFoxHEMix
           - WaveshareZero
           - WaveshareRP2350BPlusW
           - SGFDevices
